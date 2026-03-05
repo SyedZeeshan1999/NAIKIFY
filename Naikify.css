@@ -1,0 +1,573 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.naiki-navbar {
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+}
+
+.nav-list {
+    display: flex;
+    gap: 50px;
+}
+.nav-list a {
+    font-size: 16px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 30px;
+}
+button {
+    font-size: 14px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 28px;
+    color: #101010;
+    border: 2px solid #E1335E;
+    border-radius: 20%;
+}
+
+@media (max-width: 992px) {
+.hero-section {
+    background: none !important;
+    padding-bottom: 50px;
+}
+}
+@media (max-width: 992px) {
+.hero-section span {
+    color: #e1335e !important;
+    font-size: clamp(1.25rem, 1.1258rem + 0.9029vw, 2.25rem) !important;
+}
+}
+@media (max-width: 992px) {
+.hero-section h1 {
+    color: #000 !important;
+    font-size: clamp(1.5rem, 1.2517rem + 1.8059vw, 3.5rem) !important;
+    width: 100% !important;
+}
+}
+@media (max-width: 992px) {
+.hero-section p {
+    color: #000 !important;
+    font-size: clamp(0.9375rem, 0.8987rem + 0.2822vw, 1.25rem) !important;
+    width: 100% !important;
+}
+}
+
+.naiki-hero span {
+    font-size: clamp(1.25rem, 1.1258rem + 0.9029vw, 2.25rem);
+    font-weight: 700;
+    font-family: "Amatic SC";
+    line-height: 43.2px;
+    color: #FFFFFF;
+}
+.naiki-hero h1 {
+    font-size: clamp(1.5rem, 1.2517rem + 1.8059vw, 3.5rem);
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 100%;
+    width: 50%;
+    color: #FFFFFF;
+}
+.naiki-hero  p {
+    font-size: clamp(0.9375rem, 0.8987rem + 0.2822vw, 1.25rem);
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    line-height: 21px;
+    width: 50%;
+    color: #FFFFFF;
+}
+
+.BTN-1 {
+    font-size: 14px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 16.8px;
+    color: #E1335E;
+    border: 2px solid #E3E4F8;
+    background-color: #E3E4F8;
+    padding: 20px;
+}
+.BTN-2 {
+    font-size: 14px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 16.8px;
+    color: #F7DFF5;
+    border: 2px solid #F7DFF5;
+    background-color: #E1335E;
+    padding: 20px;
+}
+
+.providings {
+    display: flex;
+    gap: 80px;
+}
+.providings-text span {
+    font-size: 30px;
+    font-weight: 700;
+    font-family: "Amatic SC";
+    line-height: 100%;
+    color: #C9004F;
+}
+.providings-text h2 {
+    font-size: 32px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 45px;
+    color: #232323;
+}
+.providings-text p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    line-height: 30px;
+    color: #616161;
+    width: 90%;
+}
+.providings-text h6 {
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Quicksand";
+    line-height: 23px;
+    color: #232323;
+    width: 82%;
+}
+
+.Movement {
+    display: flex;
+    justify-content: space-between;
+}
+.movement-text span {
+    font-size: 30px;
+    font-weight: 700;
+    font-family: "Amatic SC";
+    line-height: 100%;
+    color: #C9004F;
+}
+.movement-text h2 {
+    font-size: 32px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 45px;
+    color: #232323;
+    width: 70%;
+}
+.movement-text p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    line-height: 30px;
+    color: #616161;
+    width: 90%;
+}
+.Card-A, .Card-B {
+    display: flex;
+    gap: 30px;
+}
+
+.features-text span {
+    font-size: 30px;
+    font-weight: 700;
+    font-family: "Amatic SC";
+    line-height: 100%;
+    color: #C9004F;
+}
+.features-text h2 {
+    font-size: 36px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 54px;
+    color: #232323;
+}
+.features-text p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    line-height: 30px;
+    color: #616161;
+}
+
+.cards-container {
+    background-color: #ffffff;
+}
+
+.feature-card {
+    border: 10px solid #e91e63; 
+    border-radius: 40px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+.card-title {
+    font-size: 24px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    text-transform: capitalize;
+    line-height: 40px;
+    color: #E1335E;
+    border-bottom: 3px solid #E1335E;
+}
+.card-image-box {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card-image-box img {
+    height: 250px;
+}
+.card-text {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    line-height: 30px;
+    color: #2C3147;
+}
+
+.work-text {
+    padding-top: 450px;
+}
+.work-text h2 {
+    font-size: 36px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 55px;
+    color: #232323;
+    text-align: center;
+}
+.work-text p {
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    line-height: 35px;
+    color: #616161;
+    text-align: center;
+}
+.card-box {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+.card-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+ 
+.input-group button {
+    font-size: 14px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 28px;
+    color: #FFFFFF;
+    background-color: #E1335E;
+    padding: 12px;
+}
+.footer-top h2 {
+    font-size: 24px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 24px;
+    color: #FFFFFF;
+}
+.footer-top li {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    line-height: 30px;
+    color: #EAC7E6;
+}
+.footer-top i {
+    color: #FFFFFF;
+    width: 22px;
+    height: 22px;
+}
+.footer-top p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    line-height: 30px;
+    color: #EAC7E6;
+}
+.footer-btm p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Montserrat";
+    line-height: 27.2px;
+    color: #FFFFFF;
+}
+/* Contact Section */
+
+.contact-text h6 {
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 30px;
+    color: #232323;
+}
+.contact-text p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    line-height: 30px;
+    color: #616161;
+}
+.reply h2 {
+    font-size: 36px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 36px;
+    color: #232323;
+}
+.reply p {
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    line-height: 26.25px;
+    color: #616161;
+}
+
+.form-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+.custom-input {
+    border: 1px solid #e0e0e0;
+    padding: 12px 25px;
+    font-size: 14px;
+    color: #6c757d;
+}
+.custom-input:focus {
+    box-shadow: none;
+    border-color: #e91e63;
+}
+
+/* GIFTS SECTION */
+
+@media (max-width: 992px) {
+.hero-section {
+    background: none !important;
+    padding-bottom: 50px;
+}
+}
+@media (max-width: 992px) {
+.hero-section span {
+    color: #e1335e !important;
+    font-size: clamp(1.25rem, 1.1258rem + 0.9029vw, 2.25rem) !important;
+}
+}
+@media (max-width: 992px) {
+.hero-section h2 {
+    color: #000 !important;
+    font-size: clamp(1.5rem, 1.2517rem + 1.8059vw, 3.5rem) !important;
+    width: 100% !important;
+}
+}
+@media (max-width: 992px) {
+.hero-section p {
+    color: #000 !important;
+    font-size: clamp(0.9375rem, 0.8987rem + 0.2822vw, 1.25rem) !important;
+    width: 100% !important;
+}
+}
+
+.gifts span {
+    font-size: clamp(1.25rem, 1.1258rem + 0.9029vw, 2.25rem);
+    font-weight: 700;
+    font-family: "Amatic SC";
+    line-height: 43.2px;
+    color: #FFFFFF;
+}
+.gifts h2 {
+    font-size: clamp(1.5rem, 1.2517rem + 1.8059vw, 3.5rem);
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 55px;
+    color: #FFFFFF;
+    width: 65%;
+}
+.gifts p {
+    font-size: clamp(0.9375rem, 0.8987rem + 0.2822vw, 1.25rem);
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    color: #FFFFFF;
+    width: 55%;
+}
+
+.gift-1 h2 {
+    font-size: 32px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    color: #101010;
+}
+.gift-1 span {
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Quicksand";
+    color: #101010;
+}
+.gift-1 p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    color: #101010;
+}
+
+.gift-2 h2 {
+    font-size: 32px;
+    font-weight: 700;
+    font-family: "Quicksand";
+    color: #101010;
+}
+.gift-2 p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    color: #101010;
+}
+.gift-3 span {
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Quicksand";
+    color: #101010;
+}
+.gift-3 p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    color: #101010;
+    padding-top: 20px;
+}
+.gift-4 span {
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Quicksand";
+    color: #101010;
+}
+.gift-4 p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nunito Sans";
+    color: #101010;
+    padding-top: 20px;
+    width: 80%;
+}
+.Lorem h2 {
+    font-size: clamp(1.875rem, 1.7198rem + 1.1287vw, 3.125rem);
+    font-weight: 700;
+    font-family: "Quicksand";
+    line-height: 55px;
+    color: #101010;
+    width: 90%;
+    padding-bottom: 30px;
+    margin: auto;
+}
+
+/* Container width and centering */
+.lorem-wrapper {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+/* The Pill-Shaped Wrapper */
+.custom-pill-group {
+    background-color: #ffffff;
+    border-radius: 50px;
+    padding: 10px;       
+    border: 1px solid #f0f0f0;
+}
+
+/* Input Styling */
+.custom-pill-group .form-control {
+    border-radius: 50px 0 0 50px;
+    font-size: 15px;
+    color: #666;
+}
+
+/* The Button Styling */
+.btn-join-now {
+    font-size: 22px;
+    font-weight: 700;
+    font-family: 'Quicksand';
+    line-height: 55px;
+    background-color: #e91e63;
+    color: #ffffff;
+    border-radius: 50px !important; 
+    text-transform: none;
+    padding: 10px 50px;
+    transition: all 0.3s ease-in-out;
+    border: none;
+}
+
+/* Maintain color on hover as requested previously */
+.btn-join-now:hover {
+    background-color: #e91e63 !important;
+    color: #ffffff !important;
+    opacity: 0.9;
+}
+
+/* Portfolio Section */
+/* Sidebar Header & Container */
+.sidebar-wrapper { background: #f8f9fa; border-radius: 5px; overflow: hidden; }
+.sidebar-header { background: #e91e63; color: white; padding: 12px 15px; font-weight: 600; }
+
+/* Custom Radio Indicator */
+.custom-radio {
+    width: 14px; height: 14px; border: 2px solid #ccc; border-radius: 50%;
+    margin-right: 12px; display: inline-block; position: relative;
+}
+.nav-link.active .custom-radio { border-color: #0d6efd; }
+.nav-link.active .custom-radio::after {
+    content: ''; width: 6px; height: 6px; background: #0d6efd;
+    border-radius: 50%; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+}
+
+/* Nav Links Styling */
+.nav-pills .nav-link {
+    background-color: #ffffff !important;
+    color: #444444;
+    border: none;
+    transition: color 0.3s ease;
+}
+
+.nav-pills .nav-link.active, 
+.nav-pills .nav-link:hover,
+.nav-pills .nav-link.active:hover {
+    background-color: #ffffff !important;
+    color: #e91e63 !important;           
+    font-weight: bold;
+}
+
+.nav-pills .nav-link.active .custom-radio,
+.nav-pills .nav-link:hover .custom-radio {
+    border-color: #e91e63;
+}
+
+.nav-pills .nav-link.active .custom-radio::after {
+    background: #e91e63;
+}
+
+/* Content Grid & Cards */
+.category-banner { background: #e91e63; color: white; padding: 12px 20px; font-size: 24px; font-weight: 500; border-radius: 4px; }
+.product-card { border: 2px solid #e91e63; border-radius: 12px; padding: 12px; height: 100%; }
+.product-image-box { background: #f5eded; height: 180px; border-radius: 8px; margin-bottom: 12px; }
+.price { font-weight: bold; color: #000; }
+
+@media (max-width: 992px) {
+.footer-top img {
+    margin-left: 0px !important;
+}
+}
